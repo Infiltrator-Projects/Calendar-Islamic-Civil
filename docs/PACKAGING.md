@@ -1,3 +1,5 @@
+> Historical notes for the previous implementation at `b57634123192`. See the [current packaging](../README.md#packaging).
+
 # Islamic Civil Calendar packaging
 
 Version: `VERSION`. Package: `infiltrator-calendar-islamic-civil`.

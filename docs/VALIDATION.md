@@ -1,3 +1,5 @@
+> Historical notes for the previous implementation at `b57634123192`. See the [current build and test](../README.md#build-and-test).
+
 # Islamic Civil Calendar — copy validation
 
 ## Completed checks
