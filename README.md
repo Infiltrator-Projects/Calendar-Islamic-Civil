@@ -23,3 +23,7 @@ The portable resource is `build/Islamic Civil Calendar.so`. Use `make deb` in a 
 ## Model boundary
 
 No sighting, visibility threshold, local sunset or official announcement is predicted. The word astronomical in the Thursday epoch name does not require a lunar orbit solver. A different choice for the fifteenth or sixteenth leap position changes some intermediate dates.
+
+## Installed files
+
+The portable and native packages install `/System/Libraries/Calendars/Islamic Civil.so` and `/System/Resources/Manuals/Calendars/Islamic Civil.pdf`. The package identifier remains `calendar-islamic-civil`.
